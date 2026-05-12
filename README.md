@@ -10,3 +10,6 @@ A full IP addressing plan designed from scratch using subnetting
 
 What this project covers:
 This project reflects core networking skills including network design, IP addressing, routing, and basic security policy enforcement
+
+
+<img width="2732" height="1712" alt="Image" src="https://github.com/user-attachments/assets/43034ed2-734c-4b30-89a6-b3db1834ee56" />
